@@ -9,7 +9,7 @@ namespace CleanArchitectureTemplate.Infrastructure.Persistence.Configurations
         public void Configure(EntityTypeBuilder<Class> builder)
         {
             builder.HasKey(x => x.Id);
-        
+
             builder.Property(e => e.Name).IsRequired();
 
             builder.HasMany(t => t.Students)

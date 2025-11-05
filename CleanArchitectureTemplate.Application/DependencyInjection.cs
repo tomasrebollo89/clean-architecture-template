@@ -6,7 +6,7 @@ namespace CleanArchitectureTemplate.Application
     {
         public static void ConfigureApplicationServices(this IServiceCollection services)
         {
-            services.AddMediatR(cfg => 
+            services.AddMediatR(cfg =>
                 cfg.RegisterServicesFromAssembly(typeof(DependencyInjection).Assembly));
         }
     }

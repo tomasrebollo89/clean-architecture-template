@@ -39,7 +39,7 @@ namespace CleanArchitectureTemplate.Application.Handlers.Classes
                 logger.LogError(ex, "Error occurred while creating a new class.");
                 throw;
             }
-            
+
         }
     }
 }

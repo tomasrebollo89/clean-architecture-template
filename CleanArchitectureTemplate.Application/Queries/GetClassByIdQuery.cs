@@ -3,7 +3,7 @@ using MediatR;
 
 namespace CleanArchitectureTemplate.Application.Queries
 {
-    public record GetClassByIdQuery: IRequest<ClassDto>
+    public record GetClassByIdQuery : IRequest<ClassDto>
     {
         public Guid Id { get; set; }
     }

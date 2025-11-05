@@ -13,7 +13,7 @@ namespace CleanArchitectureTemplate.Application.Handlers.Classes
         {
             this.unitOfWork = unitOfWork;
         }
-        
+
         public async Task<IEnumerable<ClassDto>> Handle(GetClassesQuery request, CancellationToken cancellationToken)
         {
             var classes = await unitOfWork.ClassesRepository.GetPagedAsync(request.PageSize, request.PageNumber, request.SearchTerm, cancellationToken);

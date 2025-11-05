@@ -14,11 +14,11 @@ namespace CleanArchitectureTemplate.Infrastructure.Persistence
 
         public UnitOfWork(ApplicationDbContext applicationDbContext)
         {
-            this.applicationDbContext = applicationDbContext;   
+            this.applicationDbContext = applicationDbContext;
         }
 
         public async Task SaveChangesAsync(CancellationToken cancellationToken)
             => await applicationDbContext.SaveChangesAsync(cancellationToken);
-        
+
     }
 }

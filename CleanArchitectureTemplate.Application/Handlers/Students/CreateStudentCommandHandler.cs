@@ -42,7 +42,7 @@ namespace CleanArchitectureTemplate.Application.Handlers.Students
                 logger.LogError(ex, "Error occurred while creating a new student.");
                 throw;
             }
-            
+
         }
     }
 }
