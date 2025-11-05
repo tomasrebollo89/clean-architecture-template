@@ -3,7 +3,7 @@ using MediatR;
 
 namespace CleanArchitectureTemplate.Application.Queries
 {
-    public class GetStudentsQuery: IRequest<List<StudentDto>>
+    public record GetStudentsQuery: IRequest<List<StudentDto>>
     {
         public int PageNumber { get; set; } = 1;
         public int PageSize { get; set; } = 10;
