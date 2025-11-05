@@ -3,13 +3,17 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CleanArchitectureTemplate.Domain", "CleanArchitectureTemplate.Domain\CleanArchitectureTemplate.Domain.csproj", "{64FE763C-9B7E-4BC2-BD69-279AFACA4F5D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CleanArchitectureTemplate.Domain", "src\CleanArchitectureTemplate.Domain\CleanArchitectureTemplate.Domain.csproj", "{64FE763C-9B7E-4BC2-BD69-279AFACA4F5D}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CleanArchitectureTemplate.Infrastructure", "CleanArchitectureTemplate.Infrastructure\CleanArchitectureTemplate.Infrastructure.csproj", "{3B64A461-B809-4A7F-A755-237D5779E704}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CleanArchitectureTemplate.Infrastructure", "src\CleanArchitectureTemplate.Infrastructure\CleanArchitectureTemplate.Infrastructure.csproj", "{3B64A461-B809-4A7F-A755-237D5779E704}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CleanArchitectureTemplate.Application", "CleanArchitectureTemplate.Application\CleanArchitectureTemplate.Application.csproj", "{4F1CD113-2D07-459B-AF05-8130CE2DCE34}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CleanArchitectureTemplate.Application", "src\CleanArchitectureTemplate.Application\CleanArchitectureTemplate.Application.csproj", "{4F1CD113-2D07-459B-AF05-8130CE2DCE34}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CleanArchitectureTemplate.API", "CleanArchitectureTemplate.API\CleanArchitectureTemplate.API.csproj", "{37742474-2AB8-4F41-A33A-C97ACD9A8AF4}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CleanArchitectureTemplate.API", "src\CleanArchitectureTemplate.API\CleanArchitectureTemplate.API.csproj", "{37742474-2AB8-4F41-A33A-C97ACD9A8AF4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0A5D80FF-9C21-46B7-A1E8-BB64C1FD38C3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CleanArchitectureTemplate.Application.UnitTests", "tests\CleanArchitectureTemplate.Application.UnitTests\CleanArchitectureTemplate.Application.UnitTests.csproj", "{DCBF6356-A24D-4B64-803B-483DBEAFE83F}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -36,5 +40,12 @@ Global
 		{37742474-2AB8-4F41-A33A-C97ACD9A8AF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{37742474-2AB8-4F41-A33A-C97ACD9A8AF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{37742474-2AB8-4F41-A33A-C97ACD9A8AF4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DCBF6356-A24D-4B64-803B-483DBEAFE83F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCBF6356-A24D-4B64-803B-483DBEAFE83F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCBF6356-A24D-4B64-803B-483DBEAFE83F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCBF6356-A24D-4B64-803B-483DBEAFE83F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{DCBF6356-A24D-4B64-803B-483DBEAFE83F} = {0A5D80FF-9C21-46B7-A1E8-BB64C1FD38C3}
 	EndGlobalSection
 EndGlobal
